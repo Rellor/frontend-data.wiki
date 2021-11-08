@@ -7,7 +7,7 @@
 **Logboek**
 
 # 🔎 Research
-**SVG**<br>
+**[SVG](https://github.com/Rellor/frontend-data/wiki/SVG)**<br>
 **D3**<br>
 
 # ✒️ Notities

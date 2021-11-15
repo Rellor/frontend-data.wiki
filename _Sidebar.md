@@ -4,7 +4,7 @@
 **Rubric**
 
 # 📖 Logboek
-**Logboek**
+**[Logboek](https://github.com/Rellor/frontend-data/wiki/Logboek)**
 
 # 🔎 Research
 **[SVG](https://github.com/Rellor/frontend-data/wiki/SVG)**<br>

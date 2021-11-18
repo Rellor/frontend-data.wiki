@@ -223,13 +223,45 @@ if  (checked1 === true && checked2 === true && checked3 === true){
 
 ## Dag 9: 18/11/2021
 
-### Standup/Checkout:
+### Standup/Checkout: 
+Niet veel mensen waren er vandaag...
 
 ### Wat heb ik gedaan?
+Ik ben bezig geweest met mijn WIKI, README en mijn code. Voor de wiki ben ik gaan werken aan d3-force, peer reviews en het logboek. Verder heb ik de readme geupdate en ben ik mijn code gaan opschonen en had ik een begin gemaakt met d3-force
 
 ### Hoe is het gegaan?
+Ging lekker! nog een hoop afgekregen vandaag
 
 ### Stukje(s) code:
+Dit is van het voorbeeld van d3-force
 ```
-//vul hier code aan
+var simulation = d3.forceSimulation(nodes)
+	.force('charge', d3.forceManyBody().strength(-2))
+	.force('center', d3.forceCenter(width / 10, height / 10))
+	.on('tick', ticked);
+//simulation aanmaken
+
+function updateNodes() {
+	u = d3.select('.nodes')
+		.selectAll('text')
+		.data(nodes)
+		.join('text')
+		.text(function(d) {
+			return d.name
+		})
+		.attr('x', function(d) {
+			return d.x
+		})
+		.attr('y', function(d) {
+			return d.y
+		})
+		.attr('dy', function(d) {
+			return 5
+		});
+}
+
+function ticked() {
+	updateNodes()
+}
+//update function aanmaken en aanroepen
 ```

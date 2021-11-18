@@ -157,7 +157,71 @@ Wat ik had gedaan was goed gelukt alleen ik hen vrij weinig gedaan helaas.
 //Vandaag geen stukje code...
 ```
 
-## Dag 6: 15/11/2021
+## Dag 7: 15/11/2021
+
+### Standup/Checkout: Iedereen doet z'n ding en het gaat lekker. Een aantal hebben al dingen die ze kunnen laten zien en het ziet er cool uit!
+
+### Wat heb ik gedaan?
+Vandaag stond helemaal in het thema van filters en checkboxen. Verder ben ik ook bezig geweest met de opmaak van mijn woorden. Ik heb het voor elkaar gekregen dat de kleur van een woord veranderd op basis van de hoeveelheid het woord voorkomt!
+
+### Hoe is het gegaan?
+Vandaag was erg lastig maar ging wel goed!
+
+### Stukje(s) code:
+```
+//color aanmaken met een range van 2 kleuren voor de kleur van de letters
+  const color = d3.scaleLinear()
+    .domain([1, 60])
+    .range([ "black", "red"])
+//geef een stijl element aan de group met color op basis van de woord grote
+   .style("fill", function(d) {
+    return color(d.size)
+   })
+```
+
+## Dag 7: 16/11/2021
+
+### Standup/Checkout: 
+Vandaag ging het best goed met iedereen. Er waren wel wat dingen waar mensen tegenaan liepen dus daar gaan een aantal naar kijken!
+
+### Wat heb ik gedaan?
+Vandaag ben ik bezig geweest met het filteren van de data van mijn wordcloud en het updaten van mijn README / WIKI. Daar ben ik de hele dag mee bezig geweest.
+
+### Hoe is het gegaan?
+Het maken van het filter was niet goed gegaan. Ik ben niet echt verder gekomen helaas :( Verder ging het werken aan de README en de WIKI Wel goed. Daar ben ik een stuk verder gekomen dus dat is top!
+
+### Stukje(s) code:
+```
+//Alle code die ik heb gebruikt doet het nog niet dus geen stukje code vandaag ):
+```
+
+## Dag 8: 17/11/2021
+
+### Standup/Checkout: 
+Opkomst was wat minder maar de mensen die er waren hadden veel voor elkaar kunnen krijgen!
+
+### Wat heb ik gedaan?
+Vandaag is het me met hulp van de docent gelukt om de filters aan de praat te krijgen! Ik kan nu data toevoegen en verwijderen met filters! Verder ben ik bezig geweest met het opschonen van mijn code en had ik even gekeken naar modules.
+
+### Hoe is het gegaan?
+Vandaag was een vermoeiende dag maar ik heb wel echt veel voor elkaar gekregen!
+
+### Stukje(s) code:
+```
+//In dit stukje zie je de if voor wanneer elke checkbox is aangevinkt. Vervolgens filtered de data bepaalde woorden en vervolgens word er een nieuwe layout gemaakt.
+if  (checked1 === true && checked2 === true && checked3 === true){
+  const filtered_data = finalData.filter((d) => d.amount === 1 || d.amount > 20)
+   let layout = d3.layout.cloud()
+     .size([width, height])
+     .words(filtered_data.map((d) => { return {text: d.word, size: d.amount} }))
+     .padding(2)
+     .fontSize((d) => { return d.size })
+     .on("end", update)
+    layout.start()
+}
+```
+
+## Dag 9: 18/11/2021
 
 ### Standup/Checkout:
 

@@ -234,7 +234,7 @@ Ging lekker! nog een hoop afgekregen vandaag
 
 ### Stukje(s) code:
 Dit is van het voorbeeld van d3-force
-```
+```javascript
 var simulation = d3.forceSimulation(nodes)
 	.force('charge', d3.forceManyBody().strength(-2))
 	.force('center', d3.forceCenter(width / 10, height / 10))

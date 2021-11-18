@@ -1,4 +1,4 @@
-### [Tom](https://github.com/Tomvandenberg11):
+### [Tom](https://github.com/Tomvandenberg11)
 **Ontvangen feedback:**
 - Logboek
 Ik moet proberen mijn logboek elke dag bij te houden (ik mis een paar dagen van deze week).
@@ -25,7 +25,7 @@ Probeer in de code comments te plaatsen zodat je (of anderen) weet wat de code d
 - Wiki
 Probeer je wiki nog even bij te werken en je onderzoek op te schrijven!
 
-### [Randy](https://github.com/randy554):
+### [Randy](https://github.com/randy554)
 **Gegeven feedback:**
 - Logboek
 Vergeet niet je logboek te updaten!

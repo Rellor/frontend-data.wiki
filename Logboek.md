@@ -168,7 +168,7 @@ Vandaag stond helemaal in het thema van filters en checkboxen. Verder ben ik ook
 Vandaag was erg lastig maar ging wel goed!
 
 ### Stukje(s) code:
-```
+```javascript
 //color aanmaken met een range van 2 kleuren voor de kleur van de letters
   const color = d3.scaleLinear()
     .domain([1, 60])
@@ -207,7 +207,7 @@ Vandaag is het me met hulp van de docent gelukt om de filters aan de praat te kr
 Vandaag was een vermoeiende dag maar ik heb wel echt veel voor elkaar gekregen!
 
 ### Stukje(s) code:
-```
+```javascript
 //In dit stukje zie je de if voor wanneer elke checkbox is aangevinkt. Vervolgens filtered de data bepaalde woorden en vervolgens word er een nieuwe layout gemaakt.
 if  (checked1 === true && checked2 === true && checked3 === true){
   const filtered_data = finalData.filter((d) => d.amount === 1 || d.amount > 20)

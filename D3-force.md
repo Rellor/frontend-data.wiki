@@ -18,7 +18,7 @@ Er zijn 4 stappen die komen kijken bij het gebruiken van d3-force:
 
 Voorbeeld:
 Hier maak je een simpele array met 5 objecten en geef je `forceManyBody`en `forceCenter` mee. `ForceManyBody` zorgt ervoor dat de objecten van elkaar aftoten en `forceCenter` zorgt ervoor dat de objeten aangetrokken worden naar een bepaald centraal punt.
-```
+```javascript
 var width = 300, height = 300
 var nodes = [{}, {}, {}, {}, {}]
 
